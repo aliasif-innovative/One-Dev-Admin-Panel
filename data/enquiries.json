@@ -1,0 +1,56 @@
+[
+  {
+    "id": "enq-1",
+    "type": "Contact",
+    "name": "Bilal Ahmed",
+    "email": "bilal.ahmed@example.pk",
+    "phone": "0300-2214590",
+    "interest": "Buying a home or shop",
+    "message": "Interested in a 4-bedroom apartment at One Signature Tower near Rizvia Chowrangi. Please share payment schedule and availability.",
+    "projectTitle": "One Signature Tower",
+    "status": "unread",
+    "emailDeliveryStatus": "sent",
+    "createdAt": "2026-11-26T11:15:00.000Z"
+  },
+  {
+    "id": "enq-2",
+    "type": "Booking",
+    "name": "Ayesha Siddiqui",
+    "email": "ayesha.s@example.pk",
+    "phone": "0321-8891234",
+    "interest": "Buying a home or shop",
+    "projectTitle": "One Signature Tower",
+    "unitDetails": "Apartment A-702 · 7th Floor · Block A",
+    "cnic": "42101-7654321-2",
+    "message": "Online booking application submitted with nominee details and signed agreement.",
+    "status": "unread",
+    "emailDeliveryStatus": "sent",
+    "createdAt": "2026-11-25T16:40:00.000Z"
+  },
+  {
+    "id": "enq-3",
+    "type": "Hero Quick Enquiry",
+    "name": "Kamran Qureshi",
+    "email": "k.qureshi@capital.pk",
+    "phone": "0333-4410099",
+    "interest": "Investing",
+    "message": "Looking for commercial retail space investment details at Square One Mall.",
+    "projectTitle": "Square One Mall",
+    "status": "unread",
+    "emailDeliveryStatus": "sent",
+    "createdAt": "2026-11-24T09:20:00.000Z"
+  },
+  {
+    "id": "enq-4",
+    "type": "Contact",
+    "name": "Tariq Mahmood",
+    "email": "tariq@industrials.pk",
+    "phone": "0345-9123456",
+    "interest": "Partnering with One Developers",
+    "message": "Inquiry regarding warehousing units at One Industrial Park (RCD Highway).",
+    "projectTitle": "One Industrial Park",
+    "status": "read",
+    "emailDeliveryStatus": "sent",
+    "createdAt": "2026-11-21T14:05:00.000Z"
+  }
+]

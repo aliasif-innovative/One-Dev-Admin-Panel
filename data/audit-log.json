@@ -1,0 +1,26 @@
+[
+  {
+    "id": "aud-1",
+    "timestamp": "2026-11-26T10:00:00.000Z",
+    "module": "settings",
+    "recordId": "global",
+    "summary": "Initialized One Developers CMS from live website",
+    "payloadPreview": "{\"brandName\":\"One Developers\",\"email\":\"info@onedevelopers.pk\"}"
+  },
+  {
+    "id": "aud-2",
+    "timestamp": "2026-11-26T10:00:01.000Z",
+    "module": "projects",
+    "recordId": "one-signature-tower",
+    "summary": "Loaded 14 gallery photos, 5 facilities, and 3 PDFs",
+    "payloadPreview": "{\"slug\":\"one-signature-tower\",\"type\":\"Residential\",\"facilities\":5}"
+  },
+  {
+    "id": "aud-3",
+    "timestamp": "2026-11-26T10:00:02.000Z",
+    "module": "booking-form",
+    "recordId": "terms-32",
+    "summary": "Loaded 32 verbatim Terms & Conditions clauses",
+    "payloadPreview": "{\"clauses\":32,\"project\":\"One Signature Tower\"}"
+  }
+]

@@ -1,0 +1,1581 @@
+{
+  "siteSettings": {
+    "brandName": "One Developers",
+    "brandShort": "One",
+    "locationTag": "One Developers · Pakistan",
+    "preloaderText": "Loading One Developers",
+    "faviconUrl": "/favicon.png",
+    "themeColor": "#EDE8E0",
+    "fontFamily": "Outfit",
+    "palette": {
+      "rosewood": "#5b2c36",
+      "petrol": "#1d3b41",
+      "graphite": "#45443f",
+      "sandstone": "#c9b49b",
+      "bone": "#ede8e0"
+    },
+    "header": {
+      "logoSymbolUrl": "https://one-developers-six.vercel.app/assets/logo-symbol.svg",
+      "logoAlt": "One Developers — back to top",
+      "navLinks": [
+        {
+          "id": "nav-1",
+          "label": "About",
+          "href": "#about",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "nav-2",
+          "label": "Our standard",
+          "href": "#standard",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "nav-3",
+          "label": "Projects",
+          "href": "#projects",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "nav-4",
+          "label": "Evidence",
+          "href": "#evidence",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "nav-5",
+          "label": "Careers",
+          "href": "https://pk.linkedin.com/company/one-developers",
+          "external": true,
+          "visible": true
+        }
+      ],
+      "mobileNavLinks": [
+        {
+          "id": "mnav-1",
+          "label": "About",
+          "href": "/#about",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "mnav-2",
+          "label": "Our standard",
+          "href": "/#standard",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "mnav-3",
+          "label": "Projects",
+          "href": "/#projects",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "mnav-4",
+          "label": "Evidence",
+          "href": "/#evidence",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "mnav-5",
+          "label": "Careers",
+          "href": "https://pk.linkedin.com/company/one-developers",
+          "external": true,
+          "visible": true
+        },
+        {
+          "id": "mnav-6",
+          "label": "Contact",
+          "href": "/#contact",
+          "external": false,
+          "visible": true
+        }
+      ],
+      "portalCtaLabel": "Login to Portal",
+      "portalCtaUrl": "https://onecapitalinvestment.vercel.app/",
+      "mobileMenuOpenLabel": "Open menu",
+      "mobileMenuCloseLabel": "Close menu",
+      "logoImageAlt": "One Developers",
+      "primaryNavAriaLabel": "Primary",
+      "mobileNavAriaLabel": "Mobile"
+    },
+    "footer": {
+      "logoFullUrl": "https://one-developers-six.vercel.app/assets/logo.svg",
+      "logoAlt": "One Developers",
+      "locationTag": "One Developers · Pakistan",
+      "heading": "Welcome to One",
+      "summary": "It is our responsibility to be a fair and reliable organization. Our focus is on community, wellbeing and smiles.",
+      "socialLinks": [
+        {
+          "id": "soc-1",
+          "platform": "Facebook",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/onedevelopers.pk",
+          "visible": true
+        },
+        {
+          "id": "soc-2",
+          "platform": "Instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/onedevelopers.pk",
+          "visible": true
+        },
+        {
+          "id": "soc-3",
+          "platform": "LinkedIn",
+          "label": "LinkedIn",
+          "url": "https://pk.linkedin.com/company/one-developers",
+          "visible": true
+        }
+      ],
+      "contactColumnTitle": "Get in Touch",
+      "address": "Office No.1, Square One Mall, Main National Stadium Road.",
+      "email": "info@onedevelopers.pk",
+      "phone": "021-111-663-111",
+      "phoneHref": "tel:+9221111663111",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "ql-1",
+          "label": "About",
+          "href": "#about",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "ql-2",
+          "label": "Our standard",
+          "href": "#standard",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "ql-3",
+          "label": "Projects",
+          "href": "#projects",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "ql-4",
+          "label": "Evidence",
+          "href": "#evidence",
+          "external": false,
+          "visible": true
+        },
+        {
+          "id": "ql-5",
+          "label": "Careers",
+          "href": "https://pk.linkedin.com/company/one-developers",
+          "external": true,
+          "visible": true
+        },
+        {
+          "id": "ql-6",
+          "label": "Contact",
+          "href": "#contact",
+          "external": false,
+          "visible": true
+        }
+      ],
+      "copyrightText": "© One Developers 2026 · Design and developed by Innovative Widget",
+      "portalLinkLabel": "Login to Portal",
+      "portalLinkUrl": "https://onecapitalinvestment.vercel.app/",
+      "backToTopLabel": "Back to top",
+      "navAriaLabel": "Footer"
+    },
+    "globalSeo": {
+      "metaTitle": "One Developers — Welcome to One",
+      "metaDescription": "Developments built with intelligent designs and a customer-centric focus. One Developers is modernising real estate development in Pakistan.",
+      "keywords": "One Developers, Real Estate Pakistan, Karachi Developments, One Signature Tower, Square One Mall, Modern Developments",
+      "ogTitle": "One Developers — Welcome to One",
+      "ogDescription": "Developments built with intelligent designs and a customer-centric focus. One Developers is modernising real estate development in Pakistan.",
+      "ogImage": "https://one-developers-six.vercel.app/media/poster-signature-tower.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/",
+      "robots": "index, follow",
+      "sectionTag": "Homepage Global"
+    }
+  },
+  "hero": {
+    "eyebrow": "One Developers · Pakistan",
+    "headline": "Welcome to One",
+    "scrollStatement": "Open the door to your future with us.",
+    "videoUrl": "https://one-developers-six.vercel.app/media/signature-tower-web.mp4",
+    "posterImageUrl": "https://one-developers-six.vercel.app/media/poster-signature-tower.jpg",
+    "playButtonLabel": "Play video",
+    "pauseButtonLabel": "Pause video",
+    "unmuteButtonLabel": "Unmute video",
+    "muteButtonLabel": "Mute video",
+    "interestLabel": "I am interested in",
+    "interestOptions": [
+      {
+        "id": "int-1",
+        "label": "Buying a home or shop",
+        "value": "Buying a home or shop",
+        "visible": true
+      },
+      {
+        "id": "int-2",
+        "label": "Investing",
+        "value": "Investing",
+        "visible": true
+      },
+      {
+        "id": "int-3",
+        "label": "Partnering with One Developers",
+        "value": "Partnering with One Developers",
+        "visible": true
+      },
+      {
+        "id": "int-4",
+        "label": "Something else",
+        "value": "Something else",
+        "visible": true
+      }
+    ],
+    "submitButtonLabel": "Get in touch",
+    "seo": {
+      "metaTitle": "Welcome to One — One Developers Pakistan",
+      "metaDescription": "Open the door to your future with us. Intelligent real estate developments across Karachi and Pakistan.",
+      "keywords": "One Developers Hero, Real Estate Karachi, Buy Home Karachi",
+      "ogTitle": "Welcome to One — One Developers",
+      "ogDescription": "Open the door to your future with us.",
+      "ogImage": "https://one-developers-six.vercel.app/media/poster-signature-tower.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#top",
+      "robots": "index, follow",
+      "sectionTag": "#top (Hero Section)"
+    }
+  },
+  "marquee": {
+    "ariaLabel": "Reliability, Community, Wellbeing, Fairtrade",
+    "items": [
+      {
+        "id": "mq-1",
+        "text": "Reliability",
+        "visible": true,
+        "imageUrl": "https://one-developers-six.vercel.app/media/reliability.jpg",
+        "imageAlt": "Reliability"
+      },
+      {
+        "id": "mq-2",
+        "text": "Community",
+        "visible": true,
+        "imageUrl": "https://one-developers-six.vercel.app/media/community.jpg",
+        "imageAlt": "Community"
+      },
+      {
+        "id": "mq-3",
+        "text": "Wellbeing",
+        "visible": true,
+        "imageUrl": "https://one-developers-six.vercel.app/media/wellbeing.jpg",
+        "imageAlt": "Wellbeing"
+      },
+      {
+        "id": "mq-4",
+        "text": "Fairtrade",
+        "visible": true,
+        "imageUrl": "https://one-developers-six.vercel.app/media/fairtrade.jpg",
+        "imageAlt": "Fairtrade"
+      }
+    ],
+    "seo": {
+      "metaTitle": "Our Core Values — Reliability, Community, Wellbeing, Fairtrade",
+      "metaDescription": "Four pillars defining One Developers across Pakistan.",
+      "keywords": "Reliability, Community, Wellbeing, Fairtrade",
+      "ogTitle": "Our Core Values — One Developers",
+      "ogDescription": "Reliability, Community, Wellbeing, Fairtrade.",
+      "ogImage": "https://one-developers-six.vercel.app/media/one-developer.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#top",
+      "robots": "index, follow",
+      "sectionTag": "Values Marquee"
+    }
+  },
+  "about": {
+    "imageUrl": "https://one-developers-six.vercel.app/media/one-developer.jpg",
+    "imageAlt": "Modern white residence with a pool",
+    "statNumber": "08",
+    "statCaption": "Developments by One across Karachi and Pakistan",
+    "headline": "Revolutionizing traditional real estate development in Pakistan.",
+    "body": "One Developers has taken on the task of revolutionizing traditional real estate development in Pakistan. Our organization cares for our employees and customers and our unique vision enables us to deliver beyond expectations. We prioritize our client’s peace of mind as our growing portfolio of landmark projects focuses on sustainable development, timeless master planning and strict regulatory compliance.",
+    "ctaLabel": "Discover more",
+    "ctaHref": "#standard",
+    "seo": {
+      "metaTitle": "About One Developers — Modern Real Estate in Pakistan",
+      "metaDescription": "One Developers has taken on the task of revolutionizing traditional real estate development in Pakistan with sustainable development and strict regulatory compliance.",
+      "keywords": "About One Developers, Real Estate Revolution Pakistan, Master Planning Karachi",
+      "ogTitle": "Revolutionizing traditional real estate development in Pakistan.",
+      "ogDescription": "08 Developments by One across Karachi and Pakistan with timeless master planning.",
+      "ogImage": "https://one-developers-six.vercel.app/media/one-developer.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#about",
+      "robots": "index, follow",
+      "sectionTag": "#about (About Section)"
+    },
+    "eyebrow": "About One Developers"
+  },
+  "purpose": {
+    "ariaLabel": "Vision and mission",
+    "tabs": [
+      {
+        "id": "pur-1",
+        "number": "01",
+        "tabTitle": "Vision",
+        "eyebrow": "One philosophy",
+        "indicator": "01 / 02 · Vision",
+        "heading": "Inspired by the world's most unique developments.",
+        "body": "We draw inspiration from the world’s most unique development endeavors, starting from historic global hubs like the floating city of Venice, developed as an oasis to escape war and invasions, to modern marvels like Singapore, Dubai and even NEOM City today. We understand that the developments we build determine the course of our future and enable us to achieve our potential, so we take this responsibility seriously.",
+        "helperButtonLabel": "Back to vision",
+        "imageUrl": "https://one-developers-six.vercel.app/media/philosophy.jpg",
+        "imageAlt": "Modern residence at dusk",
+        "visible": true
+      },
+      {
+        "id": "pur-2",
+        "number": "02",
+        "tabTitle": "Mission",
+        "eyebrow": "Our aim",
+        "indicator": "02 / 02 · Mission",
+        "heading": "To set the bar for modern developments in Pakistan.",
+        "body": "Our aim is to set the bar for modern developments in Pakistan, with homes and spaces built to last across generations. We pair intelligent design with a customer-centric focus, and we hold ourselves to being a fair and reliable organization, with community, wellbeing and smiles at the heart of everything we build.",
+        "helperButtonLabel": "Back to vision",
+        "imageUrl": "https://one-developers-six.vercel.app/media/aim.jpg",
+        "imageAlt": "Finished home ready for handover",
+        "visible": true
+      }
+    ],
+    "seo": {
+      "metaTitle": "Vision & Mission — One Philosophy & Our Aim | One Developers",
+      "metaDescription": "Inspired by the world's most unique developments, setting the bar for modern developments in Pakistan.",
+      "keywords": "One Developers Vision, One Developers Mission, Modern Architecture Pakistan",
+      "ogTitle": "Vision & Mission — One Developers",
+      "ogDescription": "To set the bar for modern developments in Pakistan.",
+      "ogImage": "https://one-developers-six.vercel.app/media/philosophy.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#purpose",
+      "robots": "index, follow",
+      "sectionTag": "#purpose (Vision & Mission)"
+    }
+  },
+  "standard": {
+    "ariaLabel": "Our standard",
+    "introEyebrow": "Our Guiding Principles",
+    "introHeading": "The One Promise.",
+    "introSubtitle": "Four guiding principles shape every development: reliability, community, wellbeing and fairtrade.",
+    "slides": [
+      {
+        "id": "std-1",
+        "number": "01",
+        "title": "Reliability",
+        "subheading": "Your trust and peace of mind is our priority.",
+        "description": "Every development we deliver is planned, approved and built so that you can rely on it, today and for generations to come.",
+        "imageUrl": "https://one-developers-six.vercel.app/media/reliability.jpg",
+        "imageAlt": "Reliability",
+        "visible": true
+      },
+      {
+        "id": "std-2",
+        "number": "02",
+        "title": "Community",
+        "subheading": "We will grow together.",
+        "description": "Our focus is on community and smiles. We build alongside the people who live, work and invest in our developments.",
+        "imageUrl": "https://one-developers-six.vercel.app/media/community.jpg",
+        "imageAlt": "Community",
+        "visible": true
+      },
+      {
+        "id": "std-3",
+        "number": "03",
+        "title": "Wellbeing",
+        "subheading": "Developments that support your health and happiness.",
+        "description": "Intelligent design that puts the wellbeing of residents and visitors first.",
+        "imageUrl": "https://one-developers-six.vercel.app/media/wellbeing.jpg",
+        "imageAlt": "Wellbeing",
+        "visible": true
+      },
+      {
+        "id": "std-4",
+        "number": "04",
+        "title": "Fairtrade",
+        "subheading": "Our price will match our quality.",
+        "description": "Honest pricing and a fair, reliable approach to every buyer, seller and investor we work with.",
+        "imageUrl": "https://one-developers-six.vercel.app/media/fairtrade.jpg",
+        "imageAlt": "Fairtrade",
+        "visible": true
+      }
+    ],
+    "seo": {
+      "metaTitle": "Our Standard — The One Promise | One Developers",
+      "metaDescription": "Four guiding principles shape every development: reliability, community, wellbeing and fairtrade.",
+      "keywords": "The One Promise, Reliability, Community, Wellbeing, Fairtrade Real Estate",
+      "ogTitle": "The One Promise — One Developers",
+      "ogDescription": "Four guiding principles shape every development: reliability, community, wellbeing and fairtrade.",
+      "ogImage": "https://one-developers-six.vercel.app/media/reliability.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#standard",
+      "robots": "index, follow",
+      "sectionTag": "#standard (Our Standard)"
+    }
+  },
+  "projectsSection": {
+    "eyebrow": "Developments by One",
+    "heading": "Built to last across generations.",
+    "subtitle": "Our aim is to set the bar for modern developments in Pakistan, with homes and spaces built to last.",
+    "desktopCtaLabel": "View this project",
+    "mobileCtaLabel": "Explore Project",
+    "chooseProjectLabel": "Choose project",
+    "seo": {
+      "metaTitle": "Projects & Developments — Built to Last Across Generations | One Developers",
+      "metaDescription": "Explore residential, retail, industrial, I.T park, and logistics developments by One Developers across Karachi and Pakistan.",
+      "keywords": "One Signature Tower, Square One Mall, One Industrial Park, One Technology Park, Square One Towers",
+      "ogTitle": "Developments by One — Built to last across generations.",
+      "ogDescription": "Residential, retail, industrial, and technology developments across Karachi and Pakistan.",
+      "ogImage": "https://one-developers-six.vercel.app/projects/one-signature-tower/front%20view.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#projects",
+      "robots": "index, follow",
+      "sectionTag": "#projects (Projects Showcase)"
+    },
+    "carouselAriaLabel": "Projects carousel",
+    "typeLabel": "Type",
+    "locationLabel": "Location",
+    "detailsLabel": "Details",
+    "selectorPrefixLabel": "Show"
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "order": "01",
+      "slug": "one-signature-tower",
+      "title": "One Signature Tower",
+      "type": "Residential",
+      "location": "Rizvia Chowrangi",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rizvia%20Chowrangi%2C%20Karachi%2C%20Pakistan",
+      "shortDetails": "3, 4 and 5 bedrooms",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/front%20view.jpg",
+      "cardImageAlt": "One Signature Tower",
+      "linkMode": "internal",
+      "externalUrl": "",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/one-tower.jpg",
+      "heroImageAlt": "Signature Tower rising above its podium of shops",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "Located just a 2 minute drive away from Rizvia Chowrangi, Signature Tower is going to be a landmark. Designed to meet the needs of its residents and built to the best quality standards the development will exceed your expectations.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": true,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "/one-signature-tower/booking-form",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [
+        {
+          "id": "ost-fac-1",
+          "indexLabel": "01 / 05",
+          "title": "Resident's Lounge",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/lounge.jpg",
+          "imageAlt": "Resident's Lounge",
+          "visible": true
+        },
+        {
+          "id": "ost-fac-2",
+          "indexLabel": "02 / 05",
+          "title": "Reception",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/lobby.jpg",
+          "imageAlt": "Reception",
+          "visible": true
+        },
+        {
+          "id": "ost-fac-3",
+          "indexLabel": "03 / 05",
+          "title": "Kids Zone",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/kids-zone.jpg",
+          "imageAlt": "Kids Zone",
+          "visible": true
+        },
+        {
+          "id": "ost-fac-4",
+          "indexLabel": "04 / 05",
+          "title": "Roof Garden",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/roof-garden.jpg",
+          "imageAlt": "Roof Garden",
+          "visible": true
+        },
+        {
+          "id": "ost-fac-5",
+          "indexLabel": "05 / 05",
+          "title": "Parking",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/parking.jpg",
+          "imageAlt": "Parking",
+          "visible": true
+        }
+      ],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "Artist’s impression",
+      "gallery": [
+        {
+          "id": "ost-gal-1",
+          "caption": "Signature Tower from the road, by day",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/exterior-day.jpg",
+          "imageAlt": "Signature Tower from the road, by day",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-2",
+          "caption": "Signature Tower at dusk",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/exterior-night.jpg",
+          "imageAlt": "Signature Tower at dusk",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-3",
+          "caption": "Podium shopfronts at the base of Signature Tower",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/entrance-1.jpg",
+          "imageAlt": "Podium shopfronts at the base of Signature Tower",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-4",
+          "caption": "Signature Tower entrance and forecourt",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/entrance-2.jpg",
+          "imageAlt": "Signature Tower entrance and forecourt",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-5",
+          "caption": "Reception lobby with the Signature Tower sign",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/lobby.jpg",
+          "imageAlt": "Reception lobby with the Signature Tower sign",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-6",
+          "caption": "Resident's lounge with sofas and warm lighting",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/lounge.jpg",
+          "imageAlt": "Resident's lounge with sofas and warm lighting",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-7",
+          "caption": "Lift lobby finished in dark stone",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/corridor.jpg",
+          "imageAlt": "Lift lobby finished in dark stone",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-8",
+          "caption": "Gym with cardio and weights equipment",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/gym.jpg",
+          "imageAlt": "Gym with cardio and weights equipment",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-9",
+          "caption": "Lounge bar and dining area",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/bar.jpg",
+          "imageAlt": "Lounge bar and dining area",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-10",
+          "caption": "Kids zone with play structures on the roof",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/kids-zone.jpg",
+          "imageAlt": "Kids zone with play structures on the roof",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-11",
+          "caption": "Roof garden with a jogging track and seating",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/roof-garden.jpg",
+          "imageAlt": "Roof garden with a jogging track and seating",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-12",
+          "caption": "Roof garden path and pergola in the evening",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/roof-path.jpg",
+          "imageAlt": "Roof garden path and pergola in the evening",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-13",
+          "caption": "Roof terrace dining at dusk",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/roof-dining.jpg",
+          "imageAlt": "Roof terrace dining at dusk",
+          "visible": true
+        },
+        {
+          "id": "ost-gal-14",
+          "caption": "Roof terrace walkway at night",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/roof-night.jpg",
+          "imageAlt": "Roof terrace walkway at night",
+          "visible": true
+        }
+      ],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [
+        {
+          "id": "ost-dl-1",
+          "indexLabel": "01",
+          "title": "Floor Plan",
+          "fileUrl": "https://one-developers-six.vercel.app/downloads/one-signature-tower/floor-plan.pdf",
+          "visible": true
+        },
+        {
+          "id": "ost-dl-2",
+          "indexLabel": "02",
+          "title": "Brochure",
+          "fileUrl": "https://one-developers-six.vercel.app/downloads/one-signature-tower/brochure.pdf",
+          "visible": true
+        },
+        {
+          "id": "ost-dl-3",
+          "indexLabel": "03",
+          "title": "Application Form",
+          "fileUrl": "https://one-developers-six.vercel.app/downloads/one-signature-tower/application-form.pdf",
+          "visible": true
+        }
+      ],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about One Signature Tower.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "square-one-mall",
+      "nextDevelopmentTitle": "Square One Mall",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/mall.jpg",
+      "seo": {
+        "metaTitle": "One Signature Tower — One Developers",
+        "metaDescription": "Located just a 2 minute drive away from Rizvia Chowrangi, Signature Tower is going to be a landmark. Designed to meet the needs of its residents and built to the best quality standards the development will exceed your expectations.",
+        "keywords": "One Signature Tower, Rizvia Chowrangi Apartments, 3 4 5 Bedroom Apartments Karachi, One Developers",
+        "ogTitle": "One Signature Tower — One Developers",
+        "ogDescription": "3, 4 and 5 bedroom residences located 2 minutes from Rizvia Chowrangi, Karachi.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/one-signature-tower/one-tower.jpg",
+        "canonicalUrl": "https://one-developers-six.vercel.app/one-signature-tower",
+        "robots": "index, follow",
+        "sectionTag": "/one-signature-tower"
+      }
+    },
+    {
+      "id": "proj-2",
+      "order": "02",
+      "slug": "square-one-mall",
+      "title": "Square One Mall",
+      "type": "Retail",
+      "location": "Main National Stadium Rd, Karachi, Pakistan",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Square%20One%20Mall%2C%20Main%20National%20Stadium%20Rd%2C%20Karachi%2C%20Pakistan",
+      "shortDetails": "Public Wifi · Wheelchair Accessible · ATM · Valet Parking",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/mall-front.jpg",
+      "cardImageAlt": "Square One Mall",
+      "linkMode": "internal",
+      "externalUrl": "",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/mall.jpg",
+      "heroImageAlt": "Looking up through the atrium of Square One Mall",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "A modern retail concept in the heart of Karachi. The mall provides an exciting, immersive experience to its visitors. Home to Pakistan's top retail and food brands like Khaadi, J. and KFC, it is an ideal destination for a fun filled family adventure.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [
+        {
+          "id": "som-fac-1",
+          "indexLabel": "01 / 04",
+          "title": "Public Wifi",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atrium-2.jpg",
+          "imageAlt": "Public Wifi",
+          "visible": true
+        },
+        {
+          "id": "som-fac-2",
+          "indexLabel": "02 / 04",
+          "title": "Wheelchair Accessible",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/accessiblemall.jpg",
+          "imageAlt": "Wheelchair Accessible",
+          "visible": true
+        },
+        {
+          "id": "som-fac-3",
+          "indexLabel": "03 / 04",
+          "title": "ATM",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atm.jpg",
+          "imageAlt": "ATM",
+          "visible": true
+        },
+        {
+          "id": "som-fac-4",
+          "indexLabel": "04 / 04",
+          "title": "Valet Parking",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/valet-parking.jpg",
+          "imageAlt": "Valet Parking",
+          "visible": true
+        }
+      ],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [
+        {
+          "id": "som-gal-1",
+          "caption": "Atrium of Square One Mall seen from the ground floor",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atrium-1.jpg",
+          "imageAlt": "Atrium of Square One Mall seen from the ground floor",
+          "visible": true
+        },
+        {
+          "id": "som-gal-2",
+          "caption": "Escalators and shopfronts inside Square One Mall",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atrium-2.jpg",
+          "imageAlt": "Escalators and shopfronts inside Square One Mall",
+          "visible": true
+        },
+        {
+          "id": "som-gal-3",
+          "caption": "Multi-level atrium with escalators at Square One Mall",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atrium-3.jpg",
+          "imageAlt": "Multi-level atrium with escalators at Square One Mall",
+          "visible": true
+        },
+        {
+          "id": "som-gal-4",
+          "caption": "Skylit atrium of Square One Mall",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/atrium-4.jpg",
+          "imageAlt": "Skylit atrium of Square One Mall",
+          "visible": true
+        },
+        {
+          "id": "som-gal-5",
+          "caption": "Visitors on the lit concourse of Square One Mall",
+          "imageUrl": "https://one-developers-six.vercel.app/projects/square-one-mall/concourse.jpg",
+          "imageAlt": "Visitors on the lit concourse of Square One Mall",
+          "visible": true
+        }
+      ],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about Square One Mall.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "one-signature-tower",
+      "nextDevelopmentTitle": "One Signature Tower",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/one-tower.jpg",
+      "seo": {
+        "metaTitle": "Square One Mall — One Developers",
+        "metaDescription": "A modern retail concept in the heart of Karachi. The mall provides an exciting, immersive experience to its visitors. Home to Pakistan's top retail and food brands like Khaadi, J. and KFC, it is an ideal destination for a fun filled family adventure.",
+        "keywords": "Square One Mall, National Stadium Road Mall Karachi, Khaadi, J., KFC, Retail Karachi",
+        "ogTitle": "Square One Mall — One Developers",
+        "ogDescription": "A modern retail concept in the heart of Karachi on Main National Stadium Rd.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/square-one-mall/mall.jpg",
+        "canonicalUrl": "https://one-developers-six.vercel.app/square-one-mall",
+        "robots": "index, follow",
+        "sectionTag": "/square-one-mall"
+      }
+    },
+    {
+      "id": "proj-3",
+      "order": "03",
+      "slug": "one-industrial-trade-center",
+      "title": "One Industrial Trade Center",
+      "type": "Industrial",
+      "location": "Korangi Industrial Area",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Korangi%20Industrial%20Area%2C%20Karachi",
+      "shortDetails": "See the full development on onedevelopers.pk",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/more/industrial-trade-center.jpg",
+      "cardImageAlt": "One Industrial Trade Center",
+      "linkMode": "external",
+      "externalUrl": "https://onedevelopers.pk/#developments",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/more/industrial-trade-center.jpg",
+      "heroImageAlt": "One Industrial Trade Center",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "One Industrial Trade Center located in Korangi Industrial Area, Karachi.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about One Industrial Trade Center.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "one-industrial-park",
+      "nextDevelopmentTitle": "One Industrial Park",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/more/industrial-park.jpg",
+      "seo": {
+        "metaTitle": "One Industrial Trade Center — One Developers",
+        "metaDescription": "One Industrial Trade Center at Korangi Industrial Area by One Developers.",
+        "keywords": "One Industrial Trade Center, Korangi Industrial Area, Industrial Real Estate",
+        "ogTitle": "One Industrial Trade Center — One Developers",
+        "ogDescription": "Industrial development in Korangi Industrial Area.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/more/industrial-trade-center.jpg",
+        "canonicalUrl": "https://onedevelopers.pk/#developments",
+        "robots": "index, follow",
+        "sectionTag": "Project 03"
+      }
+    },
+    {
+      "id": "proj-4",
+      "order": "04",
+      "slug": "one-industrial-park",
+      "title": "One Industrial Park",
+      "type": "Industrial",
+      "location": "RCD Highway",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=RCD%20Highway%2C%20Pakistan",
+      "shortDetails": "Multi-purpose modern industrial park offering a sustainable and efficient eco-system for manufacturing, warehousing and logistics facilities. Owned and operated by One. 200 Kanal | Multilevel",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/more/industrial-park.jpg",
+      "cardImageAlt": "One Industrial Park",
+      "linkMode": "external",
+      "externalUrl": "https://onedevelopers.pk/#developments",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/more/industrial-park.jpg",
+      "heroImageAlt": "One Industrial Park",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "Multi-purpose modern industrial park offering a sustainable and efficient eco-system for manufacturing, warehousing and logistics facilities. Owned and operated by One. 200 Kanal | Multilevel",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about One Industrial Park.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "one-technology-park",
+      "nextDevelopmentTitle": "One Technology Park",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/more/technology-park.jpg",
+      "seo": {
+        "metaTitle": "One Industrial Park — One Developers",
+        "metaDescription": "Multi-purpose modern industrial park offering a sustainable and efficient eco-system for manufacturing, warehousing and logistics facilities. 200 Kanal | Multilevel.",
+        "keywords": "One Industrial Park, RCD Highway, 200 Kanal Industrial Park Pakistan",
+        "ogTitle": "One Industrial Park — One Developers",
+        "ogDescription": "200 Kanal multilevel industrial eco-system for manufacturing, warehousing & logistics.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/more/industrial-park.jpg",
+        "canonicalUrl": "https://onedevelopers.pk/#developments",
+        "robots": "index, follow",
+        "sectionTag": "Project 04"
+      }
+    },
+    {
+      "id": "proj-5",
+      "order": "05",
+      "slug": "one-technology-park",
+      "title": "One Technology Park",
+      "type": "I.T Park",
+      "location": "Main M-9 Motorway",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=M-9%20Motorway%2C%20Karachi",
+      "shortDetails": "320 Kanal, multi-storey",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/more/technology-park.jpg",
+      "cardImageAlt": "One Technology Park",
+      "linkMode": "external",
+      "externalUrl": "https://onedevelopers.pk/#developments",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/more/technology-park.jpg",
+      "heroImageAlt": "One Technology Park",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "One Technology Park on Main M-9 Motorway — 320 Kanal, multi-storey.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about One Technology Park.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "square-one-towers",
+      "nextDevelopmentTitle": "Square One Towers",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/more/square-one-towers.jpg",
+      "seo": {
+        "metaTitle": "One Technology Park — I.T Park on Main M-9 Motorway | One Developers",
+        "metaDescription": "320 Kanal, multi-storey I.T Park on Main M-9 Motorway by One Developers.",
+        "keywords": "One Technology Park, IT Park Karachi, M-9 Motorway, 320 Kanal",
+        "ogTitle": "One Technology Park — One Developers",
+        "ogDescription": "320 Kanal, multi-storey I.T Park on Main M-9 Motorway.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/more/technology-park.jpg",
+        "canonicalUrl": "https://onedevelopers.pk/#developments",
+        "robots": "index, follow",
+        "sectionTag": "Project 05"
+      }
+    },
+    {
+      "id": "proj-6",
+      "order": "06",
+      "slug": "square-one-towers",
+      "title": "Square One Towers",
+      "type": "Residential",
+      "location": "Gulshan-e-Iqbal, Karachi",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gulshan-e-Iqbal%2C%20Karachi%2C%20Pakistan",
+      "shortDetails": "Residential apartments, 25 Kanal, 14 storeys, owned and operated by One",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/more/square-one-towers.jpg",
+      "cardImageAlt": "Square One Towers",
+      "linkMode": "external",
+      "externalUrl": "https://onedevelopers.pk/#developments",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/more/square-one-towers.jpg",
+      "heroImageAlt": "Square One Towers",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "Residential apartments, 25 Kanal, 14 storeys, owned and operated by One in Gulshan-e-Iqbal, Karachi.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about Square One Towers.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "one-logistics-bay",
+      "nextDevelopmentTitle": "One Logistics Bay",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/more/logistics-bay.jpg",
+      "seo": {
+        "metaTitle": "Square One Towers — Gulshan-e-Iqbal, Karachi | One Developers",
+        "metaDescription": "Residential apartments, 25 Kanal, 14 storeys, owned and operated by One in Gulshan-e-Iqbal, Karachi.",
+        "keywords": "Square One Towers, Gulshan-e-Iqbal Apartments, 14 Storeys Karachi",
+        "ogTitle": "Square One Towers — One Developers",
+        "ogDescription": "Residential apartments, 25 Kanal, 14 storeys in Gulshan-e-Iqbal, Karachi.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/more/square-one-towers.jpg",
+        "canonicalUrl": "https://onedevelopers.pk/#developments",
+        "robots": "index, follow",
+        "sectionTag": "Project 06"
+      }
+    },
+    {
+      "id": "proj-7",
+      "order": "07",
+      "slug": "one-logistics-bay",
+      "title": "One Logistics Bay",
+      "type": "Logistics",
+      "location": "K.I.A, Karachi",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Korangi%20Industrial%20Area%2C%20Karachi",
+      "shortDetails": "Warehousing and logistics hub, 32 Kanal, multilevel, owned and operated by One",
+      "cardImageUrl": "https://one-developers-six.vercel.app/projects/more/logistics-bay.jpg",
+      "cardImageAlt": "One Logistics Bay",
+      "linkMode": "external",
+      "externalUrl": "https://onedevelopers.pk/#developments",
+      "visible": true,
+      "backPillLabel": "Our developments",
+      "heroImageUrl": "https://one-developers-six.vercel.app/projects/more/logistics-bay.jpg",
+      "heroImageAlt": "One Logistics Bay",
+      "developmentEyebrow": "The development",
+      "developmentDescription": "Warehousing and logistics hub, 32 Kanal, multilevel, owned and operated by One in K.I.A, Karachi.",
+      "mapLinkLabel": "View on map",
+      "facilitiesCountLabel": "Facilities",
+      "hasBookingForm": false,
+      "bookingFormCtaLabel": "Booking form",
+      "bookingFormHref": "",
+      "getInTouchCtaLabel": "Get in touch",
+      "facilitiesEyebrow": "Facilities",
+      "facilitiesHeading": "Everything in one place.",
+      "facilities": [],
+      "galleryEyebrow": "Gallery",
+      "galleryHeading": "See the space.",
+      "galleryBadge": "",
+      "gallery": [],
+      "downloadsEyebrow": "Downloads",
+      "downloadsHeading": "Take it with you.",
+      "downloads": [],
+      "enquireEyebrow": "Get in touch",
+      "enquireHeading": "Talk to us about One Logistics Bay.",
+      "enquireSecondaryCtaLabel": "Send an enquiry",
+      "nextDevelopmentLabel": "Next development",
+      "nextDevelopmentSlug": "one-signature-tower",
+      "nextDevelopmentTitle": "One Signature Tower",
+      "nextDevelopmentImageUrl": "https://one-developers-six.vercel.app/projects/one-signature-tower/one-tower.jpg",
+      "seo": {
+        "metaTitle": "One Logistics Bay — K.I.A, Karachi | One Developers",
+        "metaDescription": "Warehousing and logistics hub, 32 Kanal, multilevel, owned and operated by One in K.I.A, Karachi.",
+        "keywords": "One Logistics Bay, Warehousing Karachi, KIA Logistics Hub",
+        "ogTitle": "One Logistics Bay — One Developers",
+        "ogDescription": "Warehousing and logistics hub, 32 Kanal, multilevel in K.I.A, Karachi.",
+        "ogImage": "https://one-developers-six.vercel.app/projects/more/logistics-bay.jpg",
+        "canonicalUrl": "https://onedevelopers.pk/#developments",
+        "robots": "index, follow",
+        "sectionTag": "Project 07"
+      }
+    }
+  ],
+  "constructionFootage": {
+    "ariaLabel": "Construction footage",
+    "videoUrl": "https://one-developers-six.vercel.app/media/one-tower-video.mp4",
+    "posterImageUrl": "https://one-developers-six.vercel.app/media/poster-one-tower.jpg",
+    "overlayStatement": "Work in progress, shown as it is.",
+    "seo": {
+      "metaTitle": "Construction Progress — Work in Progress, Shown As It Is | One Developers",
+      "metaDescription": "Live construction footage from One Developers projects in Karachi.",
+      "keywords": "Construction Footage, One Signature Tower Progress, Real Estate Site Video",
+      "ogTitle": "Work in progress, shown as it is.",
+      "ogDescription": "Construction footage from One Developers.",
+      "ogImage": "https://one-developers-six.vercel.app/media/poster-one-tower.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#evidence",
+      "robots": "index, follow",
+      "sectionTag": "Construction Footage Video"
+    }
+  },
+  "evidence": {
+    "eyebrow": "Evidence in detail",
+    "heading": "Photography documents the work.",
+    "subtitle": "Every image is labelled as completed, in progress or proposed.",
+    "tablistAriaLabel": "Evidence subjects",
+    "items": [
+      {
+        "id": "ev-1",
+        "indexLabel": "01 / 05",
+        "title": "Architectural form",
+        "caption": "Level baselines and straight verticals, photographed as built.",
+        "statusLabel": "Completed",
+        "imageUrl": "https://one-developers-six.vercel.app/media/gallery/Architectural%20form.jpg",
+        "imageAlt": "Architectural form",
+        "visible": true
+      },
+      {
+        "id": "ev-2",
+        "indexLabel": "02 / 05",
+        "title": "Material truth",
+        "caption": "Concrete, stone, joinery and the junctions where they meet.",
+        "statusLabel": "Completed",
+        "imageUrl": "https://one-developers-six.vercel.app/media/gallery/Material%20truth.jpg",
+        "imageAlt": "Material truth",
+        "visible": true
+      },
+      {
+        "id": "ev-3",
+        "indexLabel": "03 / 05",
+        "title": "Work in progress",
+        "caption": "Real construction, dated and labelled as it stands.",
+        "statusLabel": "In progress",
+        "imageUrl": "https://one-developers-six.vercel.app/media/gallery/Work%20in%20progress.jpg",
+        "imageAlt": "Work in progress",
+        "visible": true
+      },
+      {
+        "id": "ev-4",
+        "indexLabel": "04 / 05",
+        "title": "People at work",
+        "caption": "Engineers and teams mid-task on site, not posed portraits.",
+        "statusLabel": "In progress",
+        "imageUrl": "https://one-developers-six.vercel.app/media/gallery/People%20at%20work.jpg",
+        "imageAlt": "People at work",
+        "visible": true
+      },
+      {
+        "id": "ev-5",
+        "indexLabel": "05 / 05",
+        "title": "Finished interiors",
+        "caption": "Light, proportion and finish that should still look right in ten years.",
+        "statusLabel": "Completed",
+        "imageUrl": "https://one-developers-six.vercel.app/media/gallery/Finished%20interiors.jpg",
+        "imageAlt": "Finished interiors",
+        "visible": true
+      }
+    ],
+    "seo": {
+      "metaTitle": "Evidence in Detail — Photography Documents the Work | One Developers",
+      "metaDescription": "Photography documents the work. Every image is labelled as completed, in progress or proposed.",
+      "keywords": "Architectural form, Material truth, Work in progress, People at work, Finished interiors",
+      "ogTitle": "Evidence in detail — One Developers",
+      "ogDescription": "Photography documents the work.",
+      "ogImage": "https://one-developers-six.vercel.app/media/gallery/Architectural%20form.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#evidence",
+      "robots": "index, follow",
+      "sectionTag": "#evidence (Evidence Gallery)"
+    }
+  },
+  "contactSection": {
+    "imageUrl": "https://one-developers-six.vercel.app/media/contact.jpg",
+    "imageAlt": "Bright, finished living space",
+    "eyebrow": "Get in touch",
+    "heading": "Contact the team.",
+    "address": "Office No.1, Square One Mall, Main National Stadium Road.",
+    "email": "info@onedevelopers.pk",
+    "phone": "021-111-663-111",
+    "nameLabel": "Full name *",
+    "namePlaceholder": "",
+    "emailLabel": "Email *",
+    "emailPlaceholder": "",
+    "phoneLabel": "Phone (optional)",
+    "phonePlaceholder": "",
+    "interestLabel": "I am interested in *",
+    "interestDefaultOption": "Select one",
+    "interestOptions": [
+      {
+        "id": "cint-1",
+        "label": "Buying a home or shop",
+        "value": "Buying a home or shop",
+        "visible": true
+      },
+      {
+        "id": "cint-2",
+        "label": "Investing",
+        "value": "Investing",
+        "visible": true
+      },
+      {
+        "id": "cint-3",
+        "label": "Partnering with One Developers",
+        "value": "Partnering with One Developers",
+        "visible": true
+      },
+      {
+        "id": "cint-4",
+        "label": "Something else",
+        "value": "Something else",
+        "visible": true
+      }
+    ],
+    "messageLabel": "Message *",
+    "messagePlaceholder": "",
+    "submitButtonLabel": "Send message",
+    "requiredNote": "Fields marked * are required.",
+    "successMessage": "Thank you for contacting One Developers. Our team will reach out shortly.",
+    "seo": {
+      "metaTitle": "Contact One Developers — Office No.1, Square One Mall, Karachi",
+      "metaDescription": "Contact One Developers at Office No.1, Square One Mall, Main National Stadium Road. Email info@onedevelopers.pk or call 021-111-663-111.",
+      "keywords": "Contact One Developers, Square One Mall Office, 021-111-663-111",
+      "ogTitle": "Contact the team — One Developers",
+      "ogDescription": "Get in touch with One Developers in Karachi.",
+      "ogImage": "https://one-developers-six.vercel.app/media/contact.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/#contact",
+      "robots": "index, follow",
+      "sectionTag": "#contact (Contact Section)"
+    }
+  },
+  "bookingFormPage": {
+    "backLinkLabel": "One Signature Tower",
+    "backLinkHref": "/one-signature-tower",
+    "heading": "Booking form",
+    "subtitle": "Apply to book a unit at One Signature Tower.",
+    "salutationTitle": "Dear Sir,",
+    "salutationBody": "I / We request you to please book a unit in my / our name in your project, One Signature Tower, on cash and loan basis. The particulars are as under.",
+    "applicantSectionTitle": "Applicant",
+    "applicantFields": [
+      {
+        "id": "b-name",
+        "label": "Name *",
+        "placeholder": "Mr. / Mrs. / M/s.",
+        "required": true
+      },
+      {
+        "id": "b-guardian",
+        "label": "Name of Father / Husband *",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "id": "b-cnic",
+        "label": "CNIC number *",
+        "placeholder": "00000-0000000-0",
+        "required": true
+      },
+      {
+        "id": "b-phoneOffice",
+        "label": "Telephone (office) (optional)",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "id": "b-addressResidence",
+        "label": "Address (residence) *",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "id": "b-addressOffice",
+        "label": "Address (office) *",
+        "placeholder": "",
+        "required": true
+      }
+    ],
+    "nomineeSectionTitle": "Particulars of the nominee in case of death",
+    "nomineeFields": [
+      {
+        "id": "b-nomineeParticulars",
+        "label": "Particulars of the nominee in case of death *",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "id": "b-nomineeName",
+        "label": "Nominee name *",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "id": "b-nomineeRelation",
+        "label": "Relationship *",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "id": "b-nomineeCnic",
+        "label": "Nominee CNIC number *",
+        "placeholder": "00000-0000000-0",
+        "required": true
+      },
+      {
+        "id": "b-nomineeAddress",
+        "label": "Nominee address *",
+        "placeholder": "",
+        "required": true
+      }
+    ],
+    "unitSectionTitle": "Particulars of the units to be booked",
+    "unitFields": [
+      {
+        "id": "b-unit",
+        "label": "Shop / Apartment (optional)",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "id": "b-floor",
+        "label": "Floor (optional)",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "id": "b-block",
+        "label": "Block (optional)",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "declarationSectionTitle": "Declaration",
+    "termsToggleLabel": "Terms and conditions (32 clauses)",
+    "termsClauses": [
+      {
+        "id": "cl-1",
+        "clauseNumber": 1,
+        "text": "1. The Terms and Conditions, mentioned hereunder, pertain to the Residential / Commercial Project, “One Signature Tower”, being offered for booking to prospective buyers.",
+        "visible": true
+      },
+      {
+        "id": "cl-2",
+        "clauseNumber": 2,
+        "text": "2. The Apartment/Shop (s) of the above project are offered for sale on ownership basis and shall be booked on First come First served basis against Cash / Cheque only. The Terms & Conditions, Application Forms, Cost & Payment Schedule, Specification, Undertakings and the approved documents etc. shall be signed by the applicant (allottee) which will form part of Contract/Agreement for allotment of the said unit of the project.",
+        "visible": true
+      },
+      {
+        "id": "cl-3",
+        "clauseNumber": 3,
+        "text": "3. All installments will be paid by the applicant strictly in accordance with the schedule agreed at the time of booking otherwise the company shall have the right to demand a late payment surcharge and/ or increase in the price of the unit.",
+        "visible": true
+      },
+      {
+        "id": "cl-4",
+        "clauseNumber": 4,
+        "text": "4. The demand notice for the payment of Due / Over Due instalments will be mailed at the postal address of the applicant mentioned herein. However, the company shall not be responsible for non-delivery because of a change of postal address not promptly noticed by the applicant or postal mishaps.",
+        "visible": true
+      },
+      {
+        "id": "cl-5",
+        "clauseNumber": 5,
+        "text": "5. The possession and ownership of the unit shall remain with the company until full payment, including service charges for utilities and documentation etc., are made by the applicant.",
+        "visible": true
+      },
+      {
+        "id": "cl-6",
+        "clauseNumber": 6,
+        "text": "6. The allottee shall not sell, transfer or assign the Unit prior to taking possession of the same without the prior written permission of the Company. The Company may allow such sale, transfer or assignment only upon payment of all outstanding dues from the allottee. The Company, as per its sole discretion, reserves the right to charge any transfer fee for allowing such sale, transfer or assignment.",
+        "visible": true
+      },
+      {
+        "id": "cl-7",
+        "clauseNumber": 7,
+        "text": "7. The applicant shall make the payment of installments within the period specified in the demand notice, otherwise a late payment charge will be levied for outstanding dues. If the applicant fails to pay the dues with late payment charges within the period specified in the final notice, the allocation will be liable for cancellation as per clause (8) of this form.",
+        "visible": true
+      },
+      {
+        "id": "cl-8",
+        "clauseNumber": 8,
+        "text": "8. In case of failure, on the part of applicant, to make payments within the specified period or after 7 days of FINAL NOTICE, the booking / allocation shall stand cancelled and the amount deposited to-date shall only be refunded after suitable re-booking of the subject Unit is made and after deduction of ‘Service and Establishment Charges’ at the rate of 10% on the total agreed cost of the Units.",
+        "visible": true
+      },
+      {
+        "id": "cl-9",
+        "clauseNumber": 9,
+        "text": "9. In case an applicant subsequently wishes to surrender his/her Unit or it stands cancelled on the basis of clause (8) above, the amount will be refunded after completion of this project and deduction of 10% of the total agreed price of the Unit will be made from the installment deposited by the applicant, being the service & establishment charges.",
+        "visible": true
+      },
+      {
+        "id": "cl-10",
+        "clauseNumber": 10,
+        "text": "10. The applicant will pay lease expenses, documentation charges, outer development charges and all other ancillary and miscellaneous expenses to the Company as determined by them for fullfilment of the formalities of various departments/agencies as and when asked by the Company within the prescribed period of time. The cost of the unit does not include ground rent, lease execution, registration charges and legal expenses, electric, water and gas meter connection charges and/or internal/external development charges or generator cost. The applicant on demand shall pay such charges.",
+        "visible": true
+      },
+      {
+        "id": "cl-11",
+        "clauseNumber": 11,
+        "text": "11. Building maintenance shall be under taken as a separate specifc Maintenance Contract.",
+        "visible": true
+      },
+      {
+        "id": "cl-12",
+        "clauseNumber": 12,
+        "text": "12. Prior to taking over the allotted Unit, 18 months advance expenses on account of service utilities, salaries of caretakers, security guards, plumbers, electricians etc. Other administrative & overhead charges will be payable by the allottee on demand, as the Company shall be responsible for maintenance of the project for a period of 18 months from the date of handing over the POSSESSION of the FIRST Unit. The applicant will take part in the formation of a registered association before the end of the maintenance period, otherwise the Company will not be responsible for common and general services and proper upkeep/cleanliness of the project after the end of the above maintenance period.",
+        "visible": true
+      },
+      {
+        "id": "cl-13",
+        "clauseNumber": 13,
+        "text": "13. The construction of the project is expected to be completed within the given time subject to the condition of force majeure, strike, riots, war and other calamities, which are beyond the control of the Company. This also includes change in fiscal policies of the government. In such conditions the builder shall be at liberty to revise / interrupt the construction schedule.",
+        "visible": true
+      },
+      {
+        "id": "cl-14",
+        "clauseNumber": 14,
+        "text": "14. The Company will make every effort to obtain permanent electric and gas connection and meters in the name of the individual allottee at the earliest by making timely payment of challans, estimates, connection charges etc. in connection with these services. However, the Company accepts no responsibility if the supply of any of the above-mentioned services is delayed.",
+        "visible": true
+      },
+      {
+        "id": "cl-15",
+        "clauseNumber": 15,
+        "text": "15. (a) The applicant shall be liable to pay every month or on demand from the concerned authorities, the excise and taxation dues, water conservancy, ground rent, services bills i.e. Electricity (token load or permanent load), gas, water and others, directly to the concerned authorities individually or collectively by forming an association or committee. (b) The Company accepts no responsibilities if rates/tariff charges by these concerned authorities are higher than applicant’s expectations. The applicant will make his/her own arrangement individually or collectively to settle these higher/inflated rates with the concerned authorities.",
+        "visible": true
+      },
+      {
+        "id": "cl-16",
+        "clauseNumber": 16,
+        "text": "16. The applicant shall take over the physical possession of the Unit within 15 days from Issuance of an intimation letter by the Company, after clearance of all the outstanding dues and charges. In case of delay on the part of applicant, the Company shall charge penalty for care taking of his/her Unit. In case of any losses or damages of the applicants booked Unit or fixture and fittings therein, due to theft, malicious tactics, natural/climatic occurrences, antisocial activities, riots and forced/illegal occupancy etc. the resultant losses or damages will be made good by the applicant.",
+        "visible": true
+      },
+      {
+        "id": "cl-17",
+        "clauseNumber": 17,
+        "text": "17. The construction will be done according to the plan/specification, however, changes in design and/or layout of the Unit can be made by the Company, if necessary.",
+        "visible": true
+      },
+      {
+        "id": "cl-18",
+        "clauseNumber": 18,
+        "text": "18. The applicant shall not carry out any addition or alterations with regard to the structure of the building within the Unit allotted to him/her (the structure includes Columns, Slabs and Beams). He shall not change the present elevation of the building or any part thereof under any circumstances. This restriction will continue even after the applicant takes the possession of the Unit. Balcony grill/railing will be installed with the approval of the company.",
+        "visible": true
+      },
+      {
+        "id": "cl-19",
+        "clauseNumber": 19,
+        "text": "19. The applicant agrees and acknowledges: (a) To permit the representative of the Company to enter into the Unit for ascertaining the observance of the covenants made by them or for laying, testing or service mains, cables, pipes, drains, service and other items etc. The applicant shall take all precautions against the tampering of all such other services. (b) Not to make any partitions, alteration, addition or any holes, attachments or adhesion of any nature without the consent of the Company. (c) The covered area of Unit will include ancillary and services areas, walls, passages, corridors, staircases, balconies etc. (d) The company is not responsible to carry out any extra work on the request of applicant under any circumstances during the construction/finishing of the project. (e) They will not misuse the amenities provided by the Company nor will he cover/encroach them or any open area. (f) To use the Unit for the purpose as specified and approved by the Company.",
+        "visible": true
+      },
+      {
+        "id": "cl-20",
+        "clauseNumber": 20,
+        "text": "20. The Company shall have First lien, claim and charge on the Unit, its fixtures, and fittings and contents therein, in respect of any amount liable to be paid by the applicant to the Company.",
+        "visible": true
+      },
+      {
+        "id": "cl-21",
+        "clauseNumber": 21,
+        "text": "21. The amount of loan is anticipated. The Company is prepared without any legal obligation on its part to assist the applicant/allottee to obtain loan from HBFC or any other Financial Institutions. In any event the grant of loan by the HBFC shall be subject to the availability of funds and compliance with requirements of the HBFC by the applicant/allottee. In case the amount of loan is not made available for any reason whatsoever, in whole or in part, such whole or part amount of the loan will be paid by applicant/allottee to the company in CASH / cheque strictly within the given period of the demand letter of the Company.",
+        "visible": true
+      },
+      {
+        "id": "cl-22",
+        "clauseNumber": 22,
+        "text": "22. I/We undertake to provide whatever documents and certificates are required by the financing authority in connection with the grant of loan.",
+        "visible": true
+      },
+      {
+        "id": "cl-23",
+        "clauseNumber": 23,
+        "text": "23. The booking of all Units will be provisional until final payment is cleared.",
+        "visible": true
+      },
+      {
+        "id": "cl-24",
+        "clauseNumber": 24,
+        "text": "24. The use of exterior walls, front and common area is reserved by the Company for any commercial or other use at the discretion of the Company.",
+        "visible": true
+      },
+      {
+        "id": "cl-25",
+        "clauseNumber": 25,
+        "text": "25. If for any reason the Project is abandoned, the company will refund the installments received from the applicants. However, the company will not pay interest, further claims or damages of whatsoever nature.",
+        "visible": true
+      },
+      {
+        "id": "cl-26",
+        "clauseNumber": 26,
+        "text": "26. The allottees / buyers shall keep the common ways, passages, staircase & streets etc., only as common, passages and staircase & streets etc., for all the allottees / buyers / occupants of the project and shall not place anything or create any obstruction in the same.",
+        "visible": true
+      },
+      {
+        "id": "cl-27",
+        "clauseNumber": 27,
+        "text": "27. The allottee / buyer shall not bring any goods inside the unit that are hazardous, combustible or objectionable. He / She shall not cause any annoyance to other allottees / occupants.",
+        "visible": true
+      },
+      {
+        "id": "cl-28",
+        "clauseNumber": 28,
+        "text": "28. The Units shall be used only for residential purpose and the allottees / buyers / occupants shall maintain the unit in good condition and shall not do anything contrary to law and shall not use common areas for personal use.",
+        "visible": true
+      },
+      {
+        "id": "cl-29",
+        "clauseNumber": 29,
+        "text": "29. All serial numbers and or/other identification numbers and marking given in the layout plans booking and/or allocation letter pertaining to Units are on ad hoc, temporary and tentative basis and the Company reserves the right to amend/change/or renumber the same if found necessary.",
+        "visible": true
+      },
+      {
+        "id": "cl-30",
+        "clauseNumber": 30,
+        "text": "30. In case the as built area is extra, the extra amount will be charged accordingly.",
+        "visible": true
+      },
+      {
+        "id": "cl-31",
+        "clauseNumber": 31,
+        "text": "31. All Interior Items such as furniture, articles, fancy lights, kitchen, fancy tiles, bathrooms fancy fittings and false ceilings are not included.",
+        "visible": true
+      },
+      {
+        "id": "cl-32",
+        "clauseNumber": 32,
+        "text": "32. I / We hereby confirm having read, understood the aforesaid terms and conditions and hereby agreed to abide by the same unconditionally, for all times and put my / our signature herein below in token of my / our acceptance of all terms and conditions mentioned above.",
+        "visible": true
+      }
+    ],
+    "agreementCheckboxText": "I / We confirm that the above particulars are true to the best of my / our knowledge, and that I / We agree to the terms and conditions as laid down for the purchase of the Apartment & Shop, and that I / We shall pay the installments as per your schedule of demand.",
+    "dateLabel": "Date (optional)",
+    "signatureLabel": "Signature of applicant (optional, image or PDF)",
+    "submitButtonLabel": "Submit application",
+    "requiredNote": "Fields marked * are required.",
+    "successMessage": "Your booking application for One Signature Tower has been received. Our sales desk will contact you shortly.",
+    "seo": {
+      "metaTitle": "Booking form — One Signature Tower — One Developers",
+      "metaDescription": "Developments built with intelligent designs and a customer-centric focus. One Developers is modernising real estate development in Pakistan.",
+      "keywords": "One Signature Tower Booking Form, Apartment Application Karachi, One Developers",
+      "ogTitle": "Booking form — One Signature Tower",
+      "ogDescription": "Apply to book a unit at One Signature Tower.",
+      "ogImage": "https://one-developers-six.vercel.app/projects/one-signature-tower/one-tower.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/one-signature-tower/booking-form",
+      "robots": "index, follow",
+      "sectionTag": "/one-signature-tower/booking-form"
+    }
+  },
+  "notFoundPage": {
+    "label": "Error 404",
+    "message": "The page you were looking for isn’t part of this development. It may have moved or the address was mistyped.",
+    "primaryCtaLabel": "Back to home",
+    "primaryCtaHref": "/",
+    "secondaryCtaLabel": "View projects",
+    "secondaryCtaHref": "/#projects",
+    "quickLinks": [
+      {
+        "id": "nf-1",
+        "label": "Projects",
+        "href": "/#projects",
+        "external": false,
+        "visible": true
+      },
+      {
+        "id": "nf-2",
+        "label": "Standard",
+        "href": "/#standard",
+        "external": false,
+        "visible": true
+      },
+      {
+        "id": "nf-3",
+        "label": "Contact",
+        "href": "/#contact",
+        "external": false,
+        "visible": true
+      }
+    ],
+    "footerLocation": "One Developers · Karachi, Pakistan",
+    "footerEmail": "info@onedevelopers.pk",
+    "footerPhone": "021-111-663-111",
+    "seo": {
+      "metaTitle": "404 — Page Not Found | One Developers",
+      "metaDescription": "The page you were looking for isn’t part of this development. Return to One Developers.",
+      "keywords": "404, Page Not Found, One Developers",
+      "ogTitle": "404 — One Developers",
+      "ogDescription": "The page you were looking for isn’t part of this development.",
+      "ogImage": "https://one-developers-six.vercel.app/media/poster-signature-tower.jpg",
+      "canonicalUrl": "https://one-developers-six.vercel.app/404",
+      "robots": "noindex, follow",
+      "sectionTag": "404 Error Page"
+    }
+  },
+  "uiLabels": {
+    "galleryPrevAria": "Previous photographs",
+    "galleryNextAria": "Next photographs",
+    "lightboxAria": "Photograph viewer",
+    "lightboxCloseAria": "Close viewer",
+    "lightboxPrevAria": "Previous photograph",
+    "lightboxNextAria": "Next photograph",
+    "contactValidationHeading": "Please fix these fields to send your message:",
+    "contactNameError": "Enter your name so we know who to reply to.",
+    "contactEmailError": "Enter your email address.",
+    "contactInterestError": "Choose what you would like to talk about.",
+    "contactMessageError": "Add a few words about what you need (at least 10 characters).",
+    "bookingValidationHeading": "Please fix these fields to submit your application:",
+    "bookingTermsError": "Confirm that you have read and accept the terms and conditions.",
+    "galleryOpenPhotoPrefix": "Open photograph",
+    "enquireAddressLabel": "Address",
+    "enquireEmailLabel": "Email",
+    "enquirePhoneLabel": "Phone"
+  }
+}
